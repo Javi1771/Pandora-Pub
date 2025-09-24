@@ -1,0 +1,13 @@
+.env.local
+node_modules
+server.js
+172.16.4.47-key.pem
+172.16.4.47.pem
+
+/public
+middleware.js
+/.next
+/logs
+/.vercel
+/.vscode
+package-lock.json
